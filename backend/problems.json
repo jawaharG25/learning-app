@@ -1,0 +1,17 @@
+
+[
+  {
+    "id": 1,
+    "hour": 3,
+    "minute": 45,
+    "correctAnswer": "03:45",
+    "wordProblem": "What time is it if the hour hand is past 3 and the minute hand is on the 9?"
+  },
+  {
+    "id": 2,
+    "hour": 10,
+    "minute": 15,
+    "correctAnswer": "10:15",
+    "wordProblem": "If it takes 15 minutes to reach 10:30, what time is it now?"
+  }
+]
